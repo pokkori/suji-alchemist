@@ -1,0 +1,14 @@
+{
+  "name": "数字錬金術",
+  "short_name": "錬金術",
+  "description": "4x4グリッドで数字タイルを操作し、レシピ条件を満たして倍率ボーナスを獲得するパズルゲーム",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1117",
+  "theme_color": "#0D1117",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
